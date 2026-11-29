@@ -158,7 +158,7 @@ My long-term goal is to become a **Cloud & DevOps Engineer**, capable of designi
 <div align="center">
 
 <img
-  src="https://raw.githubusercontent.com/muhammadyaseenhayat03/muhammadyaseenhayat03/output/github-contribution-grid-snake.svg"
+  src="https://raw.githubusercontent.com/muhammadyaseenhayat03/muhammadyaseenhayat03/output/github-contribution-grid-snake-dark.svg"
   alt="Animated GitHub Contribution Snake"
   width="100%"
 />
