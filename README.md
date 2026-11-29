@@ -1,200 +1,102 @@
+ 
 <div align="center">
 
-<img src="https://komarev.com/ghpvc/?username=muhammadyaseenhayat03&style=for-the-badge&color=0891B2&label=PROFILE+VIEWS" />
-
-<img src="https://img.shields.io/badge/Focus-Cloud%20%26%20DevOps-06B6D4?style=for-the-badge" />
-
-</div>
-
----
-
-<h2 align="center">👨‍💻 About Me</h2>
-
-<table>
-<tr>
-<td width="50%" align="center">
-
-### 🎓 Education
-
-**BSCS Software**
-
-Abdul Wali Khan University, Mardan
-
-2023 – 2027
-
-</td>
-<td width="50%" align="center">
-
-### ☁️ Career Goal
-
-**Aspiring Cloud & DevOps Engineer**
-
-Software Development
-
-Cloud Infrastructure & Automation
-
-</td>
-</tr>
-</table>
-
-<p align="center">
-I'm a Computer Science student passionate about software development, cloud computing, and modern infrastructure. I enjoy learning how applications are built, deployed, secured, and scaled.
-</p>
-
-<p align="center">
-🌱 Learning by building practical projects<br/>
-🚀 Exploring modern development technologies<br/>
-☁️ Developing my AWS and DevOps skills<br/>
-⚙️ Interested in automation and scalable systems
-</p>
-
----
-
-<h2 align="center">⚡ Technology Stack</h2>
-
-<h3 align="center">💻 Programming & Frontend Development</h3>
-
-<p align="center">
-<img src="https://skillicons.dev/icons?i=cpp,js,html,css,react,bootstrap,tailwind&theme=dark" />
-</p>
-
-<h3 align="center">☁️ Cloud & DevOps</h3>
-
-<p align="center">
-<img src="https://skillicons.dev/icons?i=aws,docker,kubernetes,linux,bash,git,github&theme=dark" />
-</p>
-
-<h3 align="center">🗄️ Databases & Development Tools</h3>
-
-<p align="center">
-<img src="https://skillicons.dev/icons?i=mysql,postgres,vscode&theme=dark" />
-</p>
-
----
-
-<h2 align="center">☁️ My Cloud & DevOps Journey</h2>
-
-<div align="center">
-
-<img src="https://img.shields.io/badge/AWS-Cloud%20Computing-FF9900?style=for-the-badge&logo=amazonwebservices&logoColor=white" />
-<img src="https://img.shields.io/badge/Docker-Containerization-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
-<img src="https://img.shields.io/badge/Kubernetes-Orchestration-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white" />
-<img src="https://img.shields.io/badge/Linux-System%20Administration-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
-<img src="https://img.shields.io/badge/Git-Version%20Control-F05032?style=for-the-badge&logo=git&logoColor=white" />
-<img src="https://img.shields.io/badge/CI%2FCD-Automation-8B5CF6?style=for-the-badge&logo=githubactions&logoColor=white" />
-
-</div>
-
----
-
-<h2 align="center">🚀 Featured Projects</h2>
-
-<table>
-<tr>
-<td width="50%">
-
-<h3 align="center">🏥 GHDMS</h3>
-
-<p align="center">
-Government Hospital Digitization Management System
-</p>
-
-<p align="center">
-A cloud-native healthcare management platform designed to digitize hospital workflows and services.
-</p>
-
-<p align="center">
-<code>Next.js</code> <code>Microservices</code> <code>Docker</code>
-</p>
-
-</td>
-<td width="50%">
-
-<h3 align="center">🍽️ Eat-N-Split</h3>
-
-<p align="center">
-Shared Expense Management
-</p>
-
-<p align="center">
-A React application for tracking shared expenses, balances, and payments between friends.
-</p>
-
-<p align="center">
-<code>React</code> <code>JavaScript</code> <code>CSS</code>
-</p>
-
-</td>
-</tr>
-<tr>
-<td colspan="2" align="center">
-
-<h3>📖 Dictionary App</h3>
-
-A JavaScript application that retrieves word definitions and phonetics through an external API.
-
-<code>JavaScript</code> <code>HTML</code> <code>CSS</code> <code>REST API</code>
-
-</td>
-</tr>
-</table>
-
----
-
-<h2 align="center">📊 GitHub Analytics</h2>
-
-<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:090979,50:23236F,100:00D4FF&text=Muhammad%20Yaseen%20Hayat&fontSize=38&fontColor=ffffff&fontAlignY=38&desc=Cloud%20%26%20DevOps%20Enthusiast%20%7C%20Software%20Developer&descAlignY=58&descSize=16" width="100%" />
 
 <a href="https://github.com/muhammadyaseenhayat03">
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=muhammadyaseenhayat03&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub statistics" />
-</a>
-
-<a href="https://github.com/muhammadyaseenhayat03">
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=muhammadyaseenhayat03&layout=compact&theme=tokyonight&hide_border=true" alt="Most used programming languages" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3000&pause=1000&color=00D4FF&center=true&vCenter=true&width=600&lines=Building+Scalable+Digital+Solutions;Exploring+Cloud+%26+DevOps;Learning+by+Building+Real+Projects;Turning+Ideas+Into+Technology" alt="Typing SVG" />
 </a>
 
 <br/>
 
-<img width="75%" src="https://streak-stats.demolab.com?user=muhammadyaseenhayat03&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
+<img src="https://komarev.com/ghpvc/?username=muhammadyaseenhayat03&label=PROFILE+VIEWS&color=0e75b6&style=for-the-badge" />
+<img src="https://img.shields.io/github/followers/muhammadyaseenhayat03?label=FOLLOWERS&style=for-the-badge&color=blue" />
+<img src="https://img.shields.io/github/stars/muhammadyaseenhayat03?affiliations=OWNER%2CCOLLABORATOR&style=for-the-badge&label=TOTAL%20STARS&color=yellow" />
 
 </div>
 
 ---
 
-<h2 align="center">🐍 My Contribution Journey</h2>
+## 👨‍💻 Who Am I?
 
-<p align="center">
-Watch the snake travel through my GitHub contribution graph!
+<table>
+<tr>
+<td width="60%">
+
+### Muhammad Yaseen Hayat
+
+I'm a Computer Science undergraduate passionate about building software, exploring cloud technologies, and understanding how modern applications are developed, deployed, and maintained.
+
+Currently, I'm expanding my knowledge of **Cloud Computing, DevOps, and Full-Stack Development**, with a particular interest in scalable infrastructure and automation.
+
+I believe in learning through practical implementation, experimenting with technologies, and building solutions to real-world problems.
+
+</td>
+<td width="40%" align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=muhammadyaseenhayat03&show_icons=true&hide_border=true&bg_color=0D1117&title_color=00D4FF&icon_color=00D4FF&text_color=FFFFFF" width="100%" />
+
+</td>
+</tr>
+</table>
+
+🎓 **Education:** BSCS Software – Abdul Wali Khan University, Mardan (2023–2027)
+
+☁️ **Career Goal:** Cloud & DevOps Engineer
+
+💻 **Currently Exploring:** AWS, Docker, Kubernetes, CI/CD and Cloud Infrastructure
+
+🚀 **Building:** Software projects and digital solutions through 6STANZA.
+
+📍 **Location:** Nowshera, KPK, Pakistan
+
+---
+
+## ⚡ Technology Stack
+
+### Programming & Web Development
+
+<p>
+<img src="https://skillicons.dev/icons?i=cpp,js,html,css,bootstrap,tailwind,react,nodejs" />
 </p>
 
-<div align="center">
+### Cloud & DevOps
 
-<img src="https://raw.githubusercontent.com/muhammadyaseenhayat03/muhammadyaseenhayat03/output/github-contribution-grid-snake-dark.svg" alt="Animated GitHub contribution snake" width="100%" />
+<p>
+<img src="https://skillicons.dev/icons?i=aws,docker,kubernetes,linux,bash,git,github" />
+</p>
 
-</div>
+### Database & Development Tools
+
+<p>
+<img src="https://skillicons.dev/icons?i=mysql,postgres,vscode,postman" />
+</p>
 
 ---
 
-<h2 align="center">🤝 Let's Connect</h2>
+## 🚀 Featured Projects
 
-<div align="center">
+<table>
+<tr>
+<td width="50%">
 
-<a href="https://www.linkedin.com/in/muhammad-yaseen-hayat-177bb1329/">
-<img src="https://img.shields.io/badge/LinkedIn-Connect%20With%20Me-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
+### 🏥 GHDMS
 
-<a href="https://github.com/muhammadyaseenhayat03">
-<img src="https://img.shields.io/badge/GitHub-Follow%20Me-181717?style=for-the-badge&logo=github&logoColor=white" />
-</a>
+**Government Hospital Digitization Management System**
 
-<br/><br/>
+A cloud-native healthcare management platform designed to digitize hospital operations, patient registration, appointments, and hospital workflows.
 
-### 💡 My Developer Philosophy
+**Focus:** Microservices, Backend Integration, Frontend Development and Deployment.
 
-**Understand First. Build Smart. Automate Everything.**
+</td>
+<td width="50%">
 
-*Learn. Build. Break. Fix. Improve. Repeat.*
+### 🌐 6STANZA
 
-</div>
+**Technology & Digital Solutions Company**
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,40:0E7490,75:172554,100:020617&height=130&section=footer" width="100%" />
+A technology company built around six core principles:
+
+Software, Systems, Security, Scalability, Speed and Strategy.
+
+**Focus:** Web Development, Cloud,
