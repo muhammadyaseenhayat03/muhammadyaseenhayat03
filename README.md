@@ -1,115 +1,185 @@
  <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&height=220&text=YASEEN%20HAYAT&fontSize=65&color=0:020617,50:0F766E,100:2563EB&stroke=38BDF8&fontColor=FFFFFF&animation=fadeIn&desc=CODE%20%7C%20CLOUD%20%7C%20AUTOMATION&descSize=17&descAlignY=70" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,35:172554,70:0E7490,100:06B6D4&height=240&section=header&text=MUHAMMAD%20YASEEN%20HAYAT&fontSize=38&fontColor=FFFFFF&fontAlignY=38&animation=fadeIn&desc=SOFTWARE%20DEVELOPER%20%7C%20CLOUD%20%26%20DEVOPS%20ENTHUSIAST&descSize=14&descAlignY=58" width="100%" />
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=2500&pause=800&color=22D3EE&center=true&vCenter=true&width=700&lines=Software+Developer+%F0%9F%92%BB;Cloud+%26+DevOps+Enthusiast+%E2%98%81%EF%B8%8F;Building+Scalable+Solutions+%F0%9F%9A%80;Learning+AWS+%7C+Docker+%7C+Kubernetes" />
+<a href="https://readme-typing-svg.demolab.com">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=2500&pause=900&color=22D3EE&center=true&vCenter=true&width=750&lines=Welcome+to+my+GitHub+profile!;Building+Software+Solutions;Exploring+AWS+Cloud+Computing;Learning+Docker+%26+Kubernetes;Automating+Infrastructure+with+DevOps" alt="Animated typing introduction" />
+</a>
 
 <br/>
 
 <a href="https://github.com/muhammadyaseenhayat03">
-<img src="https://komarev.com/ghpvc/?username=muhammadyaseenhayat03&style=for-the-badge&color=0891b2&label=PROFILE+VIEWS" />
+<img src="https://komarev.com/ghpvc/?username=muhammadyaseenhayat03&style=for-the-badge&color=0891B2&label=PROFILE+VIEWS" />
+</a>
+<a href="https://github.com/muhammadyaseenhayat03?tab=followers">
+<img src="https://img.shields.io/github/followers/muhammadyaseenhayat03?style=for-the-badge&color=2563EB&label=FOLLOWERS" />
+</a>
+<a href="https://github.com/muhammadyaseenhayat03?tab=repositories">
+<img src="https://img.shields.io/badge/Focus-Cloud%20%26%20DevOps-06B6D4?style=for-the-badge" />
 </a>
 
 </div>
 
 ---
 
-## `whoami` 👨‍💻
+<h2 align="center">👨‍💻 About Me</h2>
 
-```yaml
-name: Muhammad Yaseen Hayat
-education: BSCS Software
-university: Abdul Wali Khan University, Mardan
-role: Aspiring Cloud & DevOps Engineer
-interests:
-  - Software Development
-  - Cloud Computing
-  - DevOps & Automation
-  - Scalable Infrastructure
-currently_learning:
-  - AWS
-  - Docker
-  - Kubernetes
-  - CI/CD
-motto: "Build things that matter."
-```
+<table>
+<tr>
+<td width="50%" align="center">
 
-I am a Computer Science student passionate about developing software and understanding the infrastructure that powers modern applications.
+### 🎓 Education
 
-I enjoy experimenting with new technologies, solving problems, and turning ideas into practical projects.
+**BSCS Software**
+
+Abdul Wali Khan University, Mardan
+
+2023 – 2027
+
+</td>
+<td width="50%" align="center">
+
+### ☁️ Career Goal
+
+**Aspiring Cloud & DevOps Engineer**
+
+Software Development
+
+Cloud Infrastructure & Automation
+
+</td>
+</tr>
+</table>
+
+<p align="center">
+I'm a Computer Science student passionate about software development, cloud computing, and modern infrastructure. I enjoy learning how applications are built, deployed, secured, and scaled.
+</p>
+
+<p align="center">
+🌱 Learning by building practical projects<br/>
+🚀 Exploring modern development technologies<br/>
+☁️ Developing my AWS and DevOps skills<br/>
+⚙️ Interested in automation and scalable systems
+</p>
 
 ---
 
-## ⚡ Technology Arsenal
+<h2 align="center">⚡ Technology Stack</h2>
+
+<h3 align="center">💻 Programming & Frontend Development</h3>
+
+<p align="center">
+<img src="https://skillicons.dev/icons?i=cpp,js,html,css,react,bootstrap,tailwind&theme=dark" />
+</p>
+
+<h3 align="center">☁️ Cloud & DevOps</h3>
+
+<p align="center">
+<img src="https://skillicons.dev/icons?i=aws,docker,kubernetes,linux,bash,git,github&theme=dark" />
+</p>
+
+<h3 align="center">🗄️ Databases & Development Tools</h3>
+
+<p align="center">
+<img src="https://skillicons.dev/icons?i=mysql,postgres,vscode&theme=dark" />
+</p>
+
+---
+
+<h2 align="center">☁️ My Cloud & DevOps Journey</h2>
 
 <div align="center">
 
-### Languages & Development
-
-<img src="https://skillicons.dev/icons?i=cpp,js,html,css,react,bootstrap,tailwind,nodejs&theme=dark" />
-
-### Cloud & Infrastructure
-
-<img src="https://skillicons.dev/icons?i=aws,docker,kubernetes,linux,bash,git,github&theme=dark" />
-
-### Databases & Tools
-
-<img src="https://skillicons.dev/icons?i=mysql,postgres,vscode&theme=dark" />
+<img src="https://img.shields.io/badge/AWS-Cloud%20Computing-FF9900?style=for-the-badge&logo=amazonwebservices&logoColor=white" />
+<img src="https://img.shields.io/badge/Docker-Containerization-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
+<img src="https://img.shields.io/badge/Kubernetes-Orchestration-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white" />
+<img src="https://img.shields.io/badge/Linux-System%20Administration-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
+<img src="https://img.shields.io/badge/Git-Version%20Control-F05032?style=for-the-badge&logo=git&logoColor=white" />
+<img src="https://img.shields.io/badge/CI%2FCD-Automation-8B5CF6?style=for-the-badge&logo=githubactions&logoColor=white" />
 
 </div>
 
 ---
 
-## 🚀 Projects I've Built
+<h2 align="center">🚀 Featured Projects</h2>
 
-| Project | Description | Technology |
-|---|---|---|
-| GHDMS | Government Hospital Digitization Management System | Microservices, Next.js |
-| Eat-N-Split | Shared expense management application | React |
-| Dictionary App | Word definitions and phonetics using an API | JavaScript |
+<table>
+<tr>
+<td width="50%">
+
+<h3 align="center">🏥 GHDMS</h3>
+
+<p align="center">
+Government Hospital Digitization Management System
+</p>
+
+<p align="center">
+A cloud-native healthcare management platform designed to digitize hospital workflows and services.
+</p>
+
+<p align="center">
+<code>Next.js</code> <code>Microservices</code> <code>Docker</code>
+</p>
+
+</td>
+<td width="50%">
+
+<h3 align="center">🍽️ Eat-N-Split</h3>
+
+<p align="center">
+Shared Expense Management
+</p>
+
+<p align="center">
+A React application for tracking shared expenses, balances, and payments between friends.
+</p>
+
+<p align="center">
+<code>React</code> <code>JavaScript</code> <code>CSS</code>
+</p>
+
+</td>
+</tr>
+<tr>
+<td colspan="2" align="center">
+
+<h3>📖 Dictionary App</h3>
+
+A JavaScript application that retrieves word definitions and phonetics through an external API.
+
+<code>JavaScript</code> <code>HTML</code> <code>CSS</code> <code>REST API</code>
+
+</td>
+</tr>
+</table>
 
 ---
 
-## ☁️ My Cloud & DevOps Roadmap
-
-```text
-Software Development
-        |
-        v
-Cloud Fundamentals (AWS)
-        |
-        v
-Containerization (Docker)
-        |
-        v
-Orchestration (Kubernetes)
-        |
-        v
-CI/CD & Automation
-        |
-        v
-Cloud Infrastructure & DevOps
-```
-
----
-
-## 📊 GitHub Performance
+<h2 align="center">📊 GitHub Analytics</h2>
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=muhammadyaseenhayat03&show_icons=true&theme=transparent&hide_border=true&title_color=22D3EE&icon_color=22D3EE&text_color=C9D1D9&rank_icon=github" />
+<a href="https://github.com/muhammadyaseenhayat03">
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=muhammadyaseenhayat03&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub statistics" />
+</a>
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=muhammadyaseenhayat03&layout=compact&theme=transparent&hide_border=true&title_color=22D3EE&text_color=C9D1D9" />
+<a href="https://github.com/muhammadyaseenhayat03">
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=muhammadyaseenhayat03&layout=compact&theme=tokyonight&hide_border=true" alt="Most used programming languages" />
+</a>
 
 <br/>
 
-<img width="75%" src="https://streak-stats.demolab.com?user=muhammadyaseenhayat03&theme=transparent&hide_border=true&ring=22D3EE&fire=0891B2&currStreakLabel=22D3EE" />
+<img width="75%" src="https://streak-stats.demolab.com?user=muhammadyaseenhayat03&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
 
 </div>
 
 ---
 
-## 🐍 Watch My Contributions Get Eaten!
+<h2 align="center">🐍 My Contribution Journey</h2>
+
+<p align="center">
+Watch the snake travel through my GitHub contribution graph!
+</p>
 
 <div align="center">
 
@@ -119,21 +189,26 @@ Cloud Infrastructure & DevOps
 
 ---
 
-## 🤝 Connect With Me
+<h2 align="center">🤝 Let's Connect</h2>
 
 <div align="center">
 
 <a href="https://www.linkedin.com/in/muhammad-yaseen-hayat-177bb1329/">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+<img src="https://img.shields.io/badge/LinkedIn-Connect%20With%20Me-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
 </a>
+
 <a href="https://github.com/muhammadyaseenhayat03">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+<img src="https://img.shields.io/badge/GitHub-Follow%20Me-181717?style=for-the-badge&logo=github&logoColor=white" />
 </a>
 
 <br/><br/>
 
-**"Great things are built one commit at a time."**
+### 💡 My Developer Philosophy
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,50:0F766E,100:2563EB&height=120&section=footer" width="100%" />
+**Understand First. Build Smart. Automate Everything.**
+
+*Learn. Build. Break. Fix. Improve. Repeat.*
 
 </div>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,40:0E7490,75:172554,100:020617&height=130&section=footer" width="100%" />
