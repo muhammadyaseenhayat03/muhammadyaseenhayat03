@@ -1,22 +1,8 @@
- <div align="center">
+<div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,35:172554,70:0E7490,100:06B6D4&height=240&section=header&text=MUHAMMAD%20YASEEN%20HAYAT&fontSize=38&fontColor=FFFFFF&fontAlignY=38&animation=fadeIn&desc=SOFTWARE%20DEVELOPER%20%7C%20CLOUD%20%26%20DEVOPS%20ENTHUSIAST&descSize=14&descAlignY=58" width="100%" />
-
-<a href="https://readme-typing-svg.demolab.com">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=2500&pause=900&color=22D3EE&center=true&vCenter=true&width=750&lines=Welcome+to+my+GitHub+profile!;Building+Software+Solutions;Exploring+AWS+Cloud+Computing;Learning+Docker+%26+Kubernetes;Automating+Infrastructure+with+DevOps" alt="Animated typing introduction" />
-</a>
-
-<br/>
-
-<a href="https://github.com/muhammadyaseenhayat03">
 <img src="https://komarev.com/ghpvc/?username=muhammadyaseenhayat03&style=for-the-badge&color=0891B2&label=PROFILE+VIEWS" />
-</a>
-<a href="https://github.com/muhammadyaseenhayat03?tab=followers">
-<img src="https://img.shields.io/github/followers/muhammadyaseenhayat03?style=for-the-badge&color=2563EB&label=FOLLOWERS" />
-</a>
-<a href="https://github.com/muhammadyaseenhayat03?tab=repositories">
+
 <img src="https://img.shields.io/badge/Focus-Cloud%20%26%20DevOps-06B6D4?style=for-the-badge" />
-</a>
 
 </div>
 
